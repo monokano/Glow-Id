@@ -4,6 +4,10 @@
 
 macOS用デスクトップアプリ
 
+## ダウンロード
+
+[Glow-Id-341.zip](https://github.com/monokano/Glow-Id/releases/download/3.4.1/Glow-Id-341.zip)
+
 ## 用途
 
 Glow Id は、Adobe InDesign ファイル（.indd / .indt / .indb / .indl / .idml）を、そのファイルが作成されたバージョンの InDesign で自動的に開くユーティリティアプリです。
