@@ -7,6 +7,7 @@ macOS用デスクトップアプリ
 ## ダウンロード
 
 [Glow-Id-341.zip](https://github.com/monokano/Glow-Id/releases/download/3.4.1/Glow-Id-341.zip)
+<br>[更新内容](https://github.com/monokano/Glow-Id/releases)
 
 ## 用途
 
