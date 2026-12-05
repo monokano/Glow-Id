@@ -1,5 +1,7 @@
 ![Glow Id icon](img/icon.png)
 
+**日本語** | [English](README.en.md)
+
 # Glow Id
 
 macOS用デスクトップアプリ
