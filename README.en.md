@@ -8,7 +8,7 @@ A desktop app for macOS
 
 ## Download
 
-[Glow-Id-341.zip](https://github.com/monokano/Glow-Id/releases/download/3.4.1/Glow-Id-341.zip)
+[Glow-Id-342.zip](https://github.com/monokano/Glow-Id/releases/download/3.4.2/Glow-Id-342.zip)
 <br>[Release notes](https://github.com/monokano/Glow-Id/releases)
 
 ## What it does
