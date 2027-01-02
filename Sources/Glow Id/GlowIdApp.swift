@@ -8,6 +8,12 @@ struct GlowIdApp: App {
     var body: some Scene {
         Settings { EmptyView() }
             .commands {
+                // 「Glow Idについて」のすぐ下
+                CommandGroup(after: .appInfo) {
+                    Button("Check for Updates…") {
+                        UpdateChecker.check()
+                    }
+                }
                 CommandGroup(replacing: .newItem) {
                     Button("Open…") {
                         let panel = NSOpenPanel()

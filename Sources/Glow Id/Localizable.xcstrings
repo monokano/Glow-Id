@@ -123,6 +123,28 @@
         }
       }
     },
+    "Check for Updates…" : {
+      "comment" : "App menu",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アップデートを確認…"
+          }
+        }
+      }
+    },
+    "Check your internet connection, or try again later." : {
+      "comment" : "Update alert: description when the check failed",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "インターネット接続を確認するか、しばらくしてからもう一度お試しください。"
+          }
+        }
+      }
+    },
     "Choose the app that opens when you double-click a file." : {
       "comment" : "Preferences: note under the file association heading",
       "localizations" : {
@@ -152,6 +174,17 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%@の.indd／.indt／.indb／.indl／.idmlのアイコンをGlow Idに取り込みます。Glow Idに関連付けたファイルのアイコンをInDesignの最新アイコンにするためです。"
+          }
+        }
+      }
+    },
+    "Couldn’t check for updates." : {
+      "comment" : "Update alert: title when the check failed",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アップデートを確認できませんでした。"
           }
         }
       }
@@ -378,6 +411,17 @@
         }
       }
     },
+    "Later" : {
+      "comment" : "Update alert: button that closes the alert without opening the download page",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "あとで"
+          }
+        }
+      }
+    },
     "macOS security may prevent this change. In the Finder, select a .indd, .indt, .indb, .indl, or .idml file, choose Get Info, choose the app in \"Open with\", and click \"Change All…\"." : {
       "comment" : "Alert: informative text when the file association was not applied",
       "localizations" : {
@@ -502,6 +546,17 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "開く"
+          }
+        }
+      }
+    },
+    "Open Download Page" : {
+      "comment" : "Update alert: button that opens the GitHub repository page",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ダウンロードページを開く"
           }
         }
       }
@@ -653,6 +708,17 @@
         }
       }
     },
+    "Version %@ is available." : {
+      "comment" : "Update alert: title when a newer version exists",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "バージョン%@があります。"
+          }
+        }
+      }
+    },
     "Version detection (.indd)" : {
       "comment" : "Preferences window: section header for the version detection mode of InDesign documents",
       "localizations" : {
@@ -698,6 +764,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ファイルを開くとき"
+          }
+        }
+      }
+    },
+    "You have the latest version." : {
+      "comment" : "Update alert: title when the app is up to date",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最新バージョンです。"
+          }
+        }
+      }
+    },
+    "You have version %@." : {
+      "comment" : "Update alert: description (installed version)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "お使いのバージョンは%@です。"
           }
         }
       }

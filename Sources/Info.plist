@@ -27,7 +27,7 @@
 	<key>LSApplicationCategoryType</key>
 	<string>public.app-category.utilities</string>
 	<key>NSHumanReadableCopyright</key>
-	<string>© 2010-2026 monokano</string>
+	<string>© 2010-2027 monokano</string>
 
 	<!-- InDesign 系 UTI をシステムに登録 -->
 	<key>UTImportedTypeDeclarations</key>
